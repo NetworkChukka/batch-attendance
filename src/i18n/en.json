@@ -1,0 +1,110 @@
+{
+  "app_name": "Batch Muster",
+  "nav": {
+    "live": "Live Attendance",
+    "admin": "Admin Dashboard",
+    "reconcile": "Reconcile"
+  },
+  "live": {
+    "search_placeholder": "Search a boy by name…",
+    "mark_present": "Mark Present",
+    "present": "Present",
+    "main_venue": "Main Venue",
+    "girls_under": "Girls under {{name}}",
+    "no_girls_left": "All batch girls already checked in.",
+    "check_in_girl": "Check in",
+    "checked_in": "Checked in",
+    "checkpoint_tab": "Checkpoint Sighting",
+    "checkpoint_location": "Location",
+    "checkpoint_location_placeholder": "e.g. Hostel, Canteen, Gate B",
+    "log_sighting": "Log Sighting",
+    "mark_absent": "Mark Not Coming",
+    "headcount": "Headcount",
+    "boys": "Boys",
+    "girls": "Girls",
+    "total": "Total"
+  },
+  "absence": {
+    "title": "Mark Not Coming",
+    "reason_required": "A reason is required.",
+    "reason_type": "Reason",
+    "reason_medical": "Medical",
+    "reason_exam": "Exam / Study Leave",
+    "reason_transport": "Transport Issue",
+    "reason_personal": "Private / Personal",
+    "reason_other": "Other",
+    "note_placeholder": "Optional note…",
+    "save": "Save Absence",
+    "category_medical": "Medical",
+    "category_private": "Private",
+    "status_unsolved": "Needs Help",
+    "status_solved": "Solved"
+  },
+  "admin": {
+    "title": "Admin Dashboard",
+    "stat_boys_present": "Boys Present",
+    "stat_girls_present": "Girls Present",
+    "stat_total_present": "Total Present",
+    "stat_unresolved": "Unresolved Absences",
+    "unresolved_list": "Needs Help to Solve",
+    "mark_solved": "Mark Solved",
+    "no_unresolved": "No open cases. Nice.",
+    "end_event": "End Event",
+    "event_ended": "Event Ended",
+    "checkpoints_seen": "Checkpoint Sightings"
+  },
+  "reconcile": {
+    "title": "Post-Event Reconcile",
+    "subtitle": "Fix supervisor assignments, add missed girls, and fill in absence reasons after the event.",
+    "boy_column": "Boy (Supervisor)",
+    "girls_column": "Girls Marked Under Him",
+    "reassign": "Reassign",
+    "remove": "Remove",
+    "add_girl": "Add girl…",
+    "unassigned_girls": "Girls Not Yet Present",
+    "absences_column": "Absences Missing a Reason",
+    "save_changes": "Save Changes",
+    "saved": "Saved",
+    "select_boy": "Select boy",
+    "select_girl": "Select girl"
+  },
+  "roles": {
+    "admin": "Admin",
+    "data_entry_venue": "Data Entry (Venue)",
+    "data_entry_checkpoint": "Data Entry (Checkpoint)",
+    "unassigned": "View Only",
+    "view_only_banner": "You're viewing this event in read-only mode. Ask the admin to assign you a role for this event to enter data."
+  },
+  "staff": {
+    "title": "Staff Assignments",
+    "subtitle": "Assign who can enter data for this event. Assignments are per-event and don't carry over.",
+    "select_user": "Select person",
+    "select_role": "Select role",
+    "checkpoint_name_placeholder": "Checkpoint name (e.g. Hostel)",
+    "assign": "Assign",
+    "remove": "Remove",
+    "current_assignments": "Current Assignments",
+    "no_staff": "No one has been assigned a role for this event yet.",
+    "already_assigned": "Already assigned"
+  },
+  "reconciliation": {
+    "title": "Physical Sheet Reconciliation",
+    "subtitle": "Enter the headcount from the paper backup sheet to check for discrepancies with the digital system.",
+    "system_count": "System",
+    "physical_count": "Physical",
+    "physical_boys": "Physical Sheet — Boys",
+    "physical_girls": "Physical Sheet — Girls",
+    "missing": "Missing",
+    "matched": "Matches",
+    "extra": "Extra in system",
+    "save": "Save Counts"
+  },
+  "common": {
+    "loading": "Loading…",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "close": "Close",
+    "error": "Something went wrong.",
+    "search": "Search"
+  }
+}

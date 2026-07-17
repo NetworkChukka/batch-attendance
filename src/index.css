@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  @apply bg-venue-bg text-venue-text font-body antialiased;
+}
+
+/* Sinhala glyphs need their own fallback stack layered on top of Inter/Sora */
+[lang="si"], .si-text {
+  font-family: 'Noto Sans Sinhala', 'Inter', system-ui, sans-serif;
+}
+
+::selection {
+  background-color: theme('colors.boy.DEFAULT');
+  color: white;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background-color: theme('colors.venue.line');
+  border-radius: 999px;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-8px) scaleY(0.96); }
+  to { opacity: 1; transform: translateY(0) scaleY(1); }
+}
+.animate-slide-down {
+  animation: slideDown 160ms ease-out;
+  transform-origin: top;
+}
